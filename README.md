@@ -10,8 +10,7 @@
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 <img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Vanilla JS" />
-<img src="https://img.shields.io/badge/Hosting-GitHub_Pages-1A5D1A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/Backend-Zero_Database\_(localStorage)-4CAF50%3Fstyle%3Dfor-the-badge" alt="Zero Backend" />
+<img src="https://img.shields.io/badge/Hosting-GitHub_Pages-1A5D1A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages" /> 
 </p>
 </div>
 
@@ -94,9 +93,6 @@ na-we-farm/
 │   ├── heroes/                # Compressed Salone farm & market hero banners
 │   ├── products/              # 19 studio produce photos
 │   └── farmers/               # 8 Salone farmer portraits
-├── TESTING_CHECKLIST.md       # Desktop & Tecno/Infinix mobile QA checklist
-├── DEPLOYMENT_GUIDE.md        # GitHub Pages & Demo Week QR code instructions
-├── A3_PORTFOLIO_CONTENT.md    # Content for Limkokwing A3 Portfolio Boards
 └── README.md                  # Project documentation
 
 ```
@@ -122,18 +118,7 @@ na-we-farm/
 
    Then visit `http://localhost:8000`.
 
-### Connect Free Email & WhatsApp (Optional)
-
-1. **Email Notifications (`js/contact.js`):** Create a free form at [formspree.io](https://formspree.io/) (50 free submissions/month) and paste your form endpoint URL (`https://formspree.io/f/YOUR_ID`) into `FORMSPREE_ENDPOINT`.
-
-2. **WhatsApp Orders (`js/contact.js` & `js/cart.js`):** Replace `23276123456` with your Freetown business WhatsApp number.
-
-3. **Google Maps Custom Markers (`js/contact.js`):** The embedded Google Map works out of the box; optionally add a Google Maps JavaScript API key to `GOOGLE_MAPS_API_KEY` for custom markers.
-
-### Deploy to GitHub Pages
-
-See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for step-by-step GitHub Pages hosting and Demo Week QR code setup.
-
+ 
 ## Collaborators (Group of 5 — Limkokwing University, Freetown)
 
 | Role | Student Name | GitHub Handle | Owned Pages & Files | Key Responsibilities | 
@@ -144,22 +129,5 @@ See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for step-by-step GitHub Pages hos
 | **Person 4 — Farmers Lead** | `[Student 4 Name]` | `@[github-handle-4]` | `farmers.html`, `how-it-works.html`, `css/farmers.css`, `css/how-it-works.css`, `js/farmers.js` | 8 Salone farmer profiles, farmer search & district filter, 3-step delivery guide | 
 | **Person 5 — QA, Contact & Deploy** | `[Student 5 Name]` | `@[github-handle-5]` | `contact.html`, `account.html`, `js/contact.js`, `js/account.js`, `TESTING_CHECKLIST.md`, `DEPLOYMENT_GUIDE.md` | Contact form (Formspree + WhatsApp), Google Maps, Demo Account, QA testing, GitHub Pages & QR code | 
 
-### Team Git Workflow
 
-```
-git checkout -b feature/<your-page-name>
-git add .
-git commit -m "Update <page-name> layout and JS logic"
-git push origin feature/<your-page-name>
-
-```
-
-Open a Pull Request into `main` for review by **Person 1 (Team Lead)** before Demo Week deployment.
-
-## Credits & Acknowledgments
-
-* **Limkokwing University of Creative Technology (Freetown, Sierra Leone)** — Project Brief & Demo Week Supervision
-
-* **Sierra Leonean Partner Farmers** across Waterloo, Makeni, Bo, and Kenema
-
-* **Fonts:** [Poppins](https://fonts.google.com/specimen/Poppins) & [Inter](https://fonts.google.com/specimen/Inter) via Google Fonts
+## Website Pages
