@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Na We Farm — From Salone Soil, To Your Door</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <script>(function(){try{var h=location.hash||"",i=h.indexOf("nwf="),s=i!==-1?JSON.parse(decodeURIComponent(h.slice(i+4).split("&")[0])):{};if(s.nawefarm_dark_v1===true||localStorage.getItem("nawefarm_dark_v1")==="true")document.body.classList.add("dark-mode");}catch(e){}})();</script>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-icon" aria-hidden="true">
+          <img src="images/logo.png" alt="Na We Farm logo" width="40" height="40">
+        </span>
+        <span class="brand-text-wrap">
+          <span class="brand-name">Na We <span>Farm</span></span>
+          <span class="brand-tagline">From Salone Soil, To Your Door</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="farmers.html">Farmers</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="account.html">Account</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="header-search-btn" class="icon-btn" type="button" aria-label="Search produce">🔍</button>
+        <button id="dark-mode-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle Dark Mode">🌓</button>
+        <a href="checkout.html" class="icon-btn" aria-label="View basket">
+          🧺 <span class="cart-badge">0</span>
+        </a>
+        <a href="shop.html" class="btn btn-primary header-order-btn">Order Now</a>
+        <button id="hamburger-btn" class="hamburger-btn" type="button" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop Produce</a></li>
+        <li><a href="farmers.html">Our Farmers</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="checkout.html">Basket / Checkout</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+          <li><a href="account.html">Account</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>From Salone Soil, To Your Door</h1>
+        <p>Fresh Sierra Leonean produce harvested at dawn in Waterloo, Makeni, Bo &amp; Kenema and delivered straight to Freetown homes.</p>
+        <div class="delivery-bar">
+          <label for="home-area-select">Delivering to:</label>
+          <select id="home-area-select">
+            <option value="Lumley">Lumley (NLe 25)</option>
+            <option value="Aberdeen">Aberdeen (NLe 30)</option>
+            <option value="Congo Town">Congo Town (NLe 25)</option>
+            <option value="Kissy">Kissy (NLe 35)</option>
+            <option value="Waterloo">Waterloo (NLe 20)</option>
+          </select>
+          <a href="shop.html" class="btn btn-primary">Shop Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Produce</h2>
+          <a href="shop.html" class="view-all-link">View All 19 Items →</a>
+        </div>
+        <div id="featured-grid" class="product-grid"></div>
+
+        <div class="home-bottom-grid">
+          <div class="steps-card">
+            <h2>How It Works</h2>
+            <div class="steps-mini-grid">
+              <div class="step-mini">
+                <span class="step-mini-icon">1</span>
+                <h3>Order Online</h3>
+                <p>Choose fresh Salone produce &amp; your Freetown area.</p>
+              </div>
+              <div class="step-mini">
+                <span class="step-mini-icon">2</span>
+                <h3>We Source Fresh</h3>
+                <p>Farmers pick your basket at 5 AM from the field.</p>
+              </div>
+              <div class="step-mini">
+                <span class="step-mini-icon">3</span>
+                <h3>Same-Day Delivery</h3>
+                <p>Pay via Cash on Delivery or Orange Money.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="farmer-week-card">
+            <div class="farmer-week-top">
+              <img src="images/farmers/aminata.jpg" alt="Aminata Kamara, Farmer of the Week">
+              <div>
+                <div class="farmer-week-label">Farmer of the Week</div>
+                <h3>Aminata Kamara</h3>
+                <p style="font-size: 0.85rem; color: var(--muted);">Waterloo • Vegetables</p>
+              </div>
+            </div>
+            <blockquote>"When Freetown families order through Na We Farm, I earn fair income without middlemen and your cassava leaf arrives crisp the same day."</blockquote>
+          </div>
+        </div>
+
+        <div class="testimonials-section">
+          <div class="section-header">
+            <h2>Freetown Buyers Love Na We Farm</h2>
+          </div>
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+              <p>"The cassava leaf and fresh fish arrived in Lumley before noon—cleaner and cheaper than the market."</p>
+              <div class="testimonial-author">— Mariama J., Lumley</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+              <p>"Ordered 5kg Makeni local rice and okra from my phone between classes. Orange Money was super easy."</p>
+              <div class="testimonial-author">— Mohamed K., Congo Town</div>
+            </article>
+            <article class="testimonial-card">
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+              <p>"Our cookery now gets weekly plantain and pepper bundles straight from Kenema and Bo farmers."</p>
+              <div class="testimonial-author">— Isatu S., Aberdeen</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About</h4>
+          <p>Na We Farm connects rural Sierra Leonean farmers directly to Freetown buyers—fresh food, fair prices, zero middlemen.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop Produce</a></li>
+            <li><a href="farmers.html">Our Farmers</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="checkout.html">Basket / Checkout</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>Wilkinson Road Hub, Freetown</li>
+            <li>+232 76 123 456</li>
+            <li>freetown@nawefarm.com</li>
+            <li><a href="contact.html">Contact &amp; WhatsApp →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p>Get weekly harvest alerts from Salone farms.</p>
+          <form id="newsletter-form" class="newsletter-form">
+            <input type="email" placeholder="Email address" required aria-label="Email address">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Na We Farm — Limkokwing University, Freetown, Sierra Leone.</div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const grid = document.getElementById("featured-grid");
+      if (grid) {
+        grid.innerHTML = PRODUCTS.filter((p) => p.featured).slice(0, 6).map(createProductCardHTML).join("");
+      }
+      const areaSel = document.getElementById("home-area-select");
+      if (areaSel) {
+        areaSel.value = nwfGet(AREA_KEY, "Lumley");
+        areaSel.addEventListener("change", (e) => {
+          nwfSet(AREA_KEY, e.target.value);
+          showToast(`Delivery area set to ${e.target.value}`);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

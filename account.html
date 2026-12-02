@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Account — Na We Farm</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/account.css">
+</head>
+<body>
+  <script>(function(){try{var h=location.hash||"",i=h.indexOf("nwf="),s=i!==-1?JSON.parse(decodeURIComponent(h.slice(i+4).split("&")[0])):{};if(s.nawefarm_dark_v1===true||localStorage.getItem("nawefarm_dark_v1")==="true")document.body.classList.add("dark-mode");}catch(e){}})();</script>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-icon" aria-hidden="true">
+          <img src="images/logo.png" alt="Na We Farm logo" width="40" height="40">
+        </span>
+        <span class="brand-text-wrap">
+          <span class="brand-name">Na We <span>Farm</span></span>
+          <span class="brand-tagline">From Salone Soil, To Your Door</span>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="farmers.html">Farmers</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="account.html" class="active">Account</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="header-search-btn" class="icon-btn" type="button" aria-label="Search produce">🔍</button>
+        <button id="dark-mode-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode">🌓</button>
+        <a href="checkout.html" class="icon-btn" aria-label="View basket">🧺 <span class="cart-badge">0</span></a>
+        <a href="shop.html" class="btn btn-primary header-order-btn">Order Now</a>
+        <button id="hamburger-btn" class="hamburger-btn" type="button" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop Produce</a></li>
+        <li><a href="farmers.html">Our Farmers</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="checkout.html">Basket / Checkout</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="account.html" class="active">Demo Account</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="account-header">
+      <h1>Demo Account &amp; Role Switcher</h1>
+      <p>Switch between Shopper, Business / Cookery, and Farmer modes—powered by <code>localStorage</code> with no login wall.</p>
+      <div class="role-tabs" role="tablist" aria-label="Select account role">
+        <button class="role-tab active" type="button" data-role="shopper">Shopper</button>
+        <button class="role-tab" type="button" data-role="business">Business / Cookery</button>
+        <button class="role-tab" type="button" data-role="farmer">Farmer</button>
+      </div>
+    </section>
+
+    <!-- 1. Shopper Panel -->
+    <section id="panel-shopper" class="role-panel active">
+      <div class="account-card">
+        <span class="role-badge">Shopper Mode</span>
+        <h2>Saved Delivery Preferences</h2>
+        <div class="form-group">
+          <label for="shopper-default-area">Default Freetown Delivery Area</label>
+          <select id="shopper-default-area" class="form-control">
+            <option value="Lumley">Lumley (NLe 25)</option>
+            <option value="Aberdeen">Aberdeen (NLe 30)</option>
+            <option value="Congo Town">Congo Town (NLe 25)</option>
+            <option value="Kissy">Kissy (NLe 35)</option>
+            <option value="Waterloo">Waterloo (NLe 20)</option>
+          </select>
+        </div>
+        <a href="shop.html" class="btn btn-primary">Browse Fresh Produce →</a>
+      </div>
+
+      <div class="account-card">
+        <h2>Your Order History</h2>
+        <div id="order-history-list"></div>
+      </div>
+    </section>
+
+    <!-- 2. Business / Cookery Panel -->
+    <section id="panel-business" class="role-panel">
+      <div class="account-card">
+        <span class="role-badge">Business / Cookery Mode</span>
+        <h2>10% Bulk Supply Discount Active</h2>
+        <p style="color: var(--muted); margin-bottom: 18px;">When Business / Cookery mode is selected, any item in your basket with <strong>5 or more units</strong> automatically receives a <strong>10% wholesale discount</strong> on Checkout.</p>
+        <button id="add-cookery-bundle" class="btn btn-primary" type="button">Add Weekly Cookery Bundle →</button>
+      </div>
+
+      <div class="account-card">
+        <h2>What's in the Weekly Cookery Bundle?</h2>
+        <ul style="padding-left: 20px; color: var(--muted);">
+          <li style="margin-bottom: 8px;"><strong>Cassava Leaf × 5 bunches</strong> (10% bulk discount applied)</li>
+          <li style="margin-bottom: 8px;"><strong>Fresh Fish × 5 kg</strong> (10% bulk discount applied)</li>
+          <li><strong>Rice (Local) × 2 bags (5kg)</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Farmer Panel -->
+    <section id="panel-farmer" class="role-panel">
+      <div class="account-card">
+        <span class="role-badge">Farmer Mode</span>
+        <h2>List Fresh Produce to Shop</h2>
+        <form id="farmer-listing-form">
+          <div class="form-group">
+            <label for="fp-name">Produce Name *</label>
+            <input id="fp-name" class="form-control" type="text" placeholder="e.g. Krain Krain" required>
+          </div>
+          <div class="form-group">
+            <label for="fp-category">Category *</label>
+            <select id="fp-category" class="form-control">
+              <option value="Vegetables">Vegetables</option>
+              <option value="Fruits">Fruits</option>
+              <option value="Rice &amp; Grains">Rice &amp; Grains</option>
+              <option value="Fish">Fish</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fp-district">District *</label>
+            <select id="fp-district" class="form-control">
+              <option value="Waterloo">Waterloo</option>
+              <option value="Makeni">Makeni</option>
+              <option value="Bo">Bo</option>
+              <option value="Kenema">Kenema</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fp-price">Price (NLe) *</label>
+            <input id="fp-price" class="form-control" type="number" min="1" placeholder="e.g. 25" required>
+          </div>
+          <div class="form-group">
+            <label for="fp-unit">Unit</label>
+            <input id="fp-unit" class="form-control" type="text" placeholder="e.g. bunch, bowl, kg">
+          </div>
+          <div class="form-group">
+            <label for="fp-photo">Produce Photo (Optional — Phone or Computer)</label>
+            <input id="fp-photo" class="form-control" type="file" accept="image/*">
+            <img id="fp-photo-preview" alt="Produce photo preview" style="display:none; margin-top:10px; max-height:140px; border-radius:8px; object-fit:cover;">
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">Publish to Shop Produce →</button>
+        </form>
+      </div>
+
+      <div class="account-card">
+        <h2>Your Published Listings</h2>
+        <div id="farmer-listings-list"></div>
+        <a href="shop.html" class="btn btn-secondary" style="margin-top: 14px;">View Live in Shop →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About</h4>
+          <p>Na We Farm connects rural Sierra Leonean farmers directly to Freetown buyers—fresh food, fair prices, zero middlemen.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop Produce</a></li>
+            <li><a href="farmers.html">Our Farmers</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="checkout.html">Basket / Checkout</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>Wilkinson Road Hub, Freetown</li>
+            <li>+232 76 123 456</li>
+            <li>freetown@nawefarm.com</li>
+            <li><a href="contact.html">Contact &amp; WhatsApp →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p>Get weekly harvest alerts from Salone farms.</p>
+          <form id="newsletter-form" class="newsletter-form">
+            <input type="email" placeholder="Email address" required aria-label="Email address">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Na We Farm — Limkokwing University, Freetown, Sierra Leone.</div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/account.js"></script>
+</body>
+</html>

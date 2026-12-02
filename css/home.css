@@ -1,0 +1,228 @@
+/* Home Page Styles */
+.hero {
+  position: relative;
+  min-height: 440px;
+  background: linear-gradient(rgba(15, 61, 15, 0.62), rgba(26, 93, 26, 0.72)),
+              url('../images/heroes/hero-home.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #FFFFFF;
+  padding: 56px 20px 80px;
+}
+
+.hero-content {
+  max-width: 760px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4.5vw, 3.1rem);
+  margin-bottom: 14px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.hero p {
+  font-size: 1.08rem;
+  color: #E8F5E9;
+  margin-bottom: 26px;
+}
+
+.delivery-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--surface);
+  color: var(--text);
+  padding: 10px 18px;
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+}
+
+.delivery-bar label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.delivery-bar select {
+  border: none;
+  background: transparent;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--deep-green);
+  cursor: pointer;
+  outline: none;
+}
+
+body.dark-mode .delivery-bar select {
+  color: var(--fresh-green);
+}
+
+.featured-section {
+  background-color: var(--bg);
+  border-radius: 24px 24px 0 0;
+  margin-top: -28px;
+  position: relative;
+  z-index: 2;
+  padding: 44px 0 20px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.section-header h2 {
+  font-size: 1.75rem;
+  color: var(--deep-green);
+}
+
+body.dark-mode .section-header h2 {
+  color: var(--fresh-green);
+}
+
+.view-all-link {
+  font-weight: 700;
+  color: var(--deep-green);
+  font-size: 0.95rem;
+}
+
+/* How It Works + Farmer of the Week Bottom Row */
+.home-bottom-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 28px;
+  margin-top: 52px;
+  align-items: stretch;
+}
+
+.steps-card,
+.farmer-week-card {
+  background-color: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 28px;
+}
+
+.steps-card h2 {
+  font-size: 1.5rem;
+  color: var(--deep-green);
+  margin-bottom: 22px;
+}
+
+.steps-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.step-mini {
+  text-align: center;
+}
+
+.step-mini-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: rgba(76, 175, 80, 0.14);
+  color: var(--deep-green);
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.step-mini h3 {
+  font-size: 0.98rem;
+  margin-bottom: 6px;
+}
+
+.step-mini p {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.farmer-week-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.farmer-week-top img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.farmer-week-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--fresh-green);
+  text-transform: uppercase;
+}
+
+.farmer-week-card blockquote {
+  font-size: 0.95rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Testimonials */
+.testimonials-section {
+  margin-top: 48px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.testimonial-card {
+  background-color: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+}
+
+.stars {
+  color: var(--warm-yellow);
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.testimonial-card p {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.testimonial-author {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--deep-green);
+}
+
+@media (max-width: 900px) {
+  .home-bottom-grid,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .steps-mini-grid {
+    grid-template-columns: 1fr;
+  }
+  .delivery-bar {
+    flex-direction: column;
+    width: 100%;
+  }
+}
