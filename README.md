@@ -10,6 +10,7 @@
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 <img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Vanilla JS" />
+<img src="https://img.shields.io/badge/Hosting-GitHub_Pages-1A5D1A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages" />
 <img src="https://img.shields.io/badge/Hosting-GitHub_Pages-1A5D1A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages" /> 
 </p>
 </div>
@@ -119,6 +120,7 @@ na-we-farm/
    Then visit `http://localhost:8000`.
 
  
+ 
 ## Collaborators (Group of 5 — Limkokwing University, Freetown)
 
 | Role | Student Name | GitHub Handle | Owned Pages & Files | Key Responsibilities | 
@@ -128,6 +130,18 @@ na-we-farm/
 | **Person 3 — Cart Lead** | `[Student 3 Name]` | `@[github-handle-3]` | `checkout.html`, `css/checkout.css`, `js/cart.js` | `localStorage` basket, delivery fee calculator, `+232` validation, bulk discount | 
 | **Person 4 — Farmers Lead** | `[Student 4 Name]` | `@[github-handle-4]` | `farmers.html`, `how-it-works.html`, `css/farmers.css`, `css/how-it-works.css`, `js/farmers.js` | 8 Salone farmer profiles, farmer search & district filter, 3-step delivery guide | 
 | **Person 5 — QA, Contact & Deploy** | `[Student 5 Name]` | `@[github-handle-5]` | `contact.html`, `account.html`, `js/contact.js`, `js/account.js`, `TESTING_CHECKLIST.md`, `DEPLOYMENT_GUIDE.md` | Contact form (Formspree + WhatsApp), Google Maps, Demo Account, QA testing, GitHub Pages & QR code | 
+
+ 
+
+ 
+
+## Credits & Acknowledgments
+
+* **Limkokwing University of Creative Technology (Freetown, Sierra Leone)** — Project Brief & Demo Week Supervision
+
+* **Sierra Leonean Partner Farmers** across Waterloo, Makeni, Bo, and Kenema
+
+* **Fonts:** [Poppins](https://fonts.google.com/specimen/Poppins) & [Inter](https://fonts.google.com/specimen/Inter) via Google Fonts
 
 
 ## Website Pages
