@@ -118,16 +118,7 @@ na-we-farm/
 
    Then visit `http://localhost:8000`.
 
-### Connect Free Email & WhatsApp (Optional)
-
-1. **Email Notifications (`js/contact.js`):** Create a free form at [formspree.io](https://formspree.io/) (50 free submissions/month) and paste your form endpoint URL (`https://formspree.io/f/YOUR_ID`) into `FORMSPREE_ENDPOINT`.
-
-2. **WhatsApp Orders (`js/contact.js` & `js/cart.js`):** Replace `23276123456` with your Freetown business WhatsApp number.
-
-3. **Google Maps Custom Markers (`js/contact.js`):** The embedded Google Map works out of the box; optionally add a Google Maps JavaScript API key to `GOOGLE_MAPS_API_KEY` for custom markers.
-
  
-
 ## Collaborators (Group of 5 — Limkokwing University, Freetown)
 
 | Role | Student Name | GitHub Handle | Owned Pages & Files | Key Responsibilities | 
