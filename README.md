@@ -10,8 +10,8 @@
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 <img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Vanilla JS" />
-<img src="https://img.shields.io/badge/Hosting-GitHub_Pages-1A5D1A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages" />
-<img src="https://img.shields.io/badge/Hosting-GitHub_Pages-1A5D1A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages" /> 
+<img src="https://img.shields.io/badge/Hosting-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+<img src="https://img.shields.io/badge/Forms-Formspree-E5122E?style=for-the-badge&logo=formspree&logoColor=white" alt="Formspree" />
 </p>
 </div>
 
