@@ -168,7 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <p>Your Na We Farm order (<strong>NLe ${grandTotal}</strong> via <strong>${paymentVal}</strong>) is confirmed for delivery to <strong>${addressVal}, ${areaVal}</strong>.</p>
           <p style="margin-top: 8px;">We will contact you on <strong>${phoneVal}</strong> once your fresh produce leaves the farm.</p>
           <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:16px;">
-            <a href="https://wa.me/23276123456?text=${encodeURIComponent(`New Na We Farm Order!\nName: ${nameVal}\nPhone: ${phoneVal}\nArea: ${areaVal}\nAddress: ${addressVal}\nPayment: ${paymentVal}\nTotal: NLe ${grandTotal}`)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Send Order on WhatsApp</a>
+            <a href="https://wa.me/23299253604?text=${encodeURIComponent(`New Na We Farm Order!\nName: ${nameVal}\nPhone: ${phoneVal}\nArea: ${areaVal}\nAddress: ${addressVal}\nPayment: ${paymentVal}\nTotal: NLe ${grandTotal}`)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Send Order on WhatsApp</a>
             <a href="shop.html" class="btn btn-primary">Continue Shopping</a>
             <a href="account.html" class="btn btn-secondary">View Order History</a>
           </div>
