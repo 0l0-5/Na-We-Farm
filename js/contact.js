@@ -1,12 +1,12 @@
 /* Contact Page — Formspree Email API + WhatsApp Click-to-Chat + Google Maps */
 
-// 1. Replace with your free Formspree Form Endpoint from https://formspree.io/ (e.g. "https://formspree.io/f/xabcdefg")
+ 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/xwlogryb";
 
-// 2. Replace with your Freetown business WhatsApp number (country code + number, no + or spaces)
+ 
 const WHATSAPP_NUMBER = "23299253604";
 
-// 3. Optional: Paste your Google Maps JavaScript API key from Google Cloud Console
+ 
 const GOOGLE_MAPS_API_KEY = "";
 const FREETOWN_HUB = { lat: 8.4771, lng: -13.2683 };
 
