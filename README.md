@@ -130,10 +130,10 @@ na-we-farm/
 | Role | Student Name | GitHub Handle | Owned Pages & Files | Key Responsibilities | 
 | ----- | ----- | ----- | ----- | ----- | 
 | **Person 1 — Team Lead** | `SEPTIMUS MOHAMED KAMARA` | `@0L0-5` | `index.html`, `about.html`, `css/style.css`, `css/home.css`, `css/about.css` | Design system, sticky header/footer, dark mode, Home & About pages | 
-| **Person 2 — Shop Lead** | `MARIAN NGOBEH` | `@[github` | `shop.html`, `css/shop.css`, `js/shop.js`, `js/data.js` | 19-item Salone catalog, live search, category & district filter logic | 
-| **Person 3 — Cart Lead** | `BINTA JALLOH` | `@[github-handle-3]` | `checkout.html`, `css/checkout.css`, `js/cart.js` | `localStorage` basket, delivery fee calculator, `+232` validation, bulk discount | 
-| **Person 4 — Farmers Lead** | `EDWINA NICOLE` | `@[github-handle-4]` | `farmers.html`, `how-it-works.html`, `css/farmers.css`, `css/how-it-works.css`, `js/farmers.js` | 8 Salone farmer profiles, farmer search & district filter, 3-step delivery guide | 
-| **Person 5 — QA, Contact & Deploy** | `FANTA MARION BANGURA` | `@[github-handle-5]` | `contact.html`, `account.html`, `js/contact.js`, `js/account.js`, `TESTING_CHECKLIST.md`, `DEPLOYMENT_GUIDE.md` | Contact form (Formspree + WhatsApp), Google Maps, Demo Account, QA testing, Netlify & QR code | 
+| **Person 2 — Shop Lead** | `MARIAN NGOBEH` | `@marianngobeh200-web` | `shop.html`, `css/shop.css`, `js/shop.js`, `js/data.js` | 19-item Salone catalog, live search, category & district filter logic | 
+| **Person 3 — Cart Lead** | `BINTA JALLOH` | `@jallohbinta589-bit` | `checkout.html`, `css/checkout.css`, `js/cart.js` | `localStorage` basket, delivery fee calculator, `+232` validation, bulk discount | 
+| **Person 4 — Farmers Lead** | `EDWINA NICOLE` | `@blessedbbyen247-tech` | `farmers.html`, `how-it-works.html`, `css/farmers.css`, `css/how-it-works.css`, `js/farmers.js` | 8 Salone farmer profiles, farmer search & district filter, 3-step delivery guide | 
+| **Person 5 — QA, Contact & Deploy** | `FANTA MARION BANGURA` | `@fantamarionb-art` | `contact.html`, `account.html`, `js/contact.js`, `js/account.js`, `TESTING_CHECKLIST.md`, `DEPLOYMENT_GUIDE.md` | Contact form (Formspree + WhatsApp), Google Maps, Demo Account, QA testing, Netlify & QR code | 
 
  
 
