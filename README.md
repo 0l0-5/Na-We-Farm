@@ -129,11 +129,11 @@ na-we-farm/
 
 | Role | Student Name | GitHub Handle | Owned Pages & Files | Key Responsibilities | 
 | ----- | ----- | ----- | ----- | ----- | 
-| **Person 1 — Team Lead** | `SEPTIMUS MOHAMED KAMARA` | `@0L0-5` | `index.html`, `about.html`, `css/style.css`, `css/home.css`, `css/about.css` | Design system, sticky header/footer, dark mode, Home & About pages | 
-| **Person 2 — Shop Lead** | `MARIAN NGOBEH` | `@marianngobeh200-web` | `shop.html`, `css/shop.css`, `js/shop.js`, `js/data.js` | 19-item Salone catalog, live search, category & district filter logic | 
-| **Person 3 — Cart Lead** | `BINTA JALLOH` | `@jallohbinta589-bit` | `checkout.html`, `css/checkout.css`, `js/cart.js` | `localStorage` basket, delivery fee calculator, `+232` validation, bulk discount | 
-| **Person 4 — Farmers Lead** | `EDWINA NICOLE` | `@blessedbbyen247-tech` | `farmers.html`, `how-it-works.html`, `css/farmers.css`, `css/how-it-works.css`, `js/farmers.js` | 8 Salone farmer profiles, farmer search & district filter, 3-step delivery guide | 
-| **Person 5 — QA, Contact & Deploy** | `FANTA MARION BANGURA` | `@fantamarionb-art` | `contact.html`, `account.html`, `js/contact.js`, `js/account.js`, `TESTING_CHECKLIST.md`, `DEPLOYMENT_GUIDE.md` | Contact form (Formspree + WhatsApp), Google Maps, Demo Account, QA testing, Netlify & QR code | 
+| **Person 1 — Team Lead** | `SEPTIMUS MOHAMED KAMARA` | [@0l0-5](https://github.com/0l0-5) | `index.html`, `about.html`, `css/style.css`, `css/home.css`, `css/about.css` `did the A3 documentation` | Design system, sticky header/footer, dark mode, Home & About pages `did the A3 documentation` | 
+| **Person 2 — Shop Lead** | `MARIAN NGOBEH` | [@marianngobeh200-web](https://github.com/marianngobeh200-web) | `shop.html`, `css/shop.css`, `js/shop.js`, `js/data.js` `figma design` | 19-item Salone catalog, live search, category & district filter logic ` did figma design` | 
+| **Person 3 — Cart Lead** | `BINTA JALLOH` | [@jallohbintas959-hash](https://github.com/jallohbintas959-hash) | `checkout.html`, `css/checkout.css`, `js/cart.js` | `localStorage` basket, delivery fee calculator, `+232` validation, bulk discount | 
+| **Person 4 — Farmers Lead** | `EDWINA NICOLE` | [@blessedbbyedn247-tech](https://github.com/blessedbbyedn247-tech) | `farmers.html`, `how-it-works.html`, `css/farmers.css`, `css/how-it-works.css`, `js/farmers.js` | 8 Salone farmer profiles, farmer search & district filter, 3-step delivery guide | 
+| **Person 5 — QA, Contact & Deploy** | `FANTA MARION BANGURA` |  [@fantamarionb-art](https://github.com/fantamarionb-art) | `contact.html`, `account.html`, `js/contact.js`, `js/account.js`, `TESTING_CHECKLIST.md`, `DEPLOYMENT_GUIDE.md` | Contact form (Formspree + WhatsApp), Google Maps, Demo Account, QA testing, Netlify & QR code | 
 
  
 
