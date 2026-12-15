@@ -15,6 +15,10 @@
 </p>
 </div>
 
+## QR LINKS
+<img width="1960" height="785" alt="QR" src="https://github.com/user-attachments/assets/2602f0e8-258a-4922-9258-41cd8fdd6c0b" />
+ 
+
 ## Project Overview
 
 **Na We Farm** was designed and engineered by a 5-student team at **Limkokwing University of Creative Technology, Freetown, Sierra Leone** for **Demo Week** and **A3 Portfolio** presentation.
@@ -125,11 +129,11 @@ na-we-farm/
 
 | Role | Student Name | GitHub Handle | Owned Pages & Files | Key Responsibilities | 
 | ----- | ----- | ----- | ----- | ----- | 
-| **Person 1 — Team Lead** | `[Student 1 Name]` | `@[github-handle-1]` | `index.html`, `about.html`, `css/style.css`, `css/home.css`, `css/about.css` | Design system, sticky header/footer, dark mode, Home & About pages | 
-| **Person 2 — Shop Lead** | `[Student 2 Name]` | `@[github-handle-2]` | `shop.html`, `css/shop.css`, `js/shop.js`, `js/data.js` | 19-item Salone catalog, live search, category & district filter logic | 
-| **Person 3 — Cart Lead** | `[Student 3 Name]` | `@[github-handle-3]` | `checkout.html`, `css/checkout.css`, `js/cart.js` | `localStorage` basket, delivery fee calculator, `+232` validation, bulk discount | 
-| **Person 4 — Farmers Lead** | `[Student 4 Name]` | `@[github-handle-4]` | `farmers.html`, `how-it-works.html`, `css/farmers.css`, `css/how-it-works.css`, `js/farmers.js` | 8 Salone farmer profiles, farmer search & district filter, 3-step delivery guide | 
-| **Person 5 — QA, Contact & Deploy** | `[Student 5 Name]` | `@[github-handle-5]` | `contact.html`, `account.html`, `js/contact.js`, `js/account.js`, `TESTING_CHECKLIST.md`, `DEPLOYMENT_GUIDE.md` | Contact form (Formspree + WhatsApp), Google Maps, Demo Account, QA testing, GitHub Pages & QR code | 
+| **Person 1 — Team Lead** | `SEPTIMUS MOHAMED KAMARA` | `@0L0-5` | `index.html`, `about.html`, `css/style.css`, `css/home.css`, `css/about.css` | Design system, sticky header/footer, dark mode, Home & About pages | 
+| **Person 2 — Shop Lead** | `MARIAN NGOBEH` | `@[github` | `shop.html`, `css/shop.css`, `js/shop.js`, `js/data.js` | 19-item Salone catalog, live search, category & district filter logic | 
+| **Person 3 — Cart Lead** | `BINTA JALLOH` | `@[github-handle-3]` | `checkout.html`, `css/checkout.css`, `js/cart.js` | `localStorage` basket, delivery fee calculator, `+232` validation, bulk discount | 
+| **Person 4 — Farmers Lead** | `EDWINA NICOLE` | `@[github-handle-4]` | `farmers.html`, `how-it-works.html`, `css/farmers.css`, `css/how-it-works.css`, `js/farmers.js` | 8 Salone farmer profiles, farmer search & district filter, 3-step delivery guide | 
+| **Person 5 — QA, Contact & Deploy** | `FANTA MARION BANGURA` | `@[github-handle-5]` | `contact.html`, `account.html`, `js/contact.js`, `js/account.js`, `TESTING_CHECKLIST.md`, `DEPLOYMENT_GUIDE.md` | Contact form (Formspree + WhatsApp), Google Maps, Demo Account, QA testing, Netlify & QR code | 
 
  
 
@@ -145,3 +149,45 @@ na-we-farm/
 
 
 ## Website Pages
+
+*  HOME PAGE
+  <img width="1920" height="3028" alt="home page" src="https://github.com/user-attachments/assets/f77ef1ba-76e7-4293-a760-f360ae623224" />
+
+##
+
+
+*  SHOP PAGE
+  <img width="1920" height="4562" alt="shop" src="https://github.com/user-attachments/assets/98294f05-232b-4fd9-904d-23c7eb57bfd6" />
+
+##
+
+
+*  FARMERS PAGE
+   <img width="1920" height="2695" alt="farmers" src="https://github.com/user-attachments/assets/470a53bd-ea11-4cf8-9c13-69845eddc480" />
+
+##
+
+*  HOW-IT-WORKS PAGE
+   <img width="1920" height="1856" alt="how-it-works" src="https://github.com/user-attachments/assets/f50bce59-89af-4b54-bda5-2b29edd25c63" />
+
+##
+
+
+*  ABOUT PAGE
+   <img width="1920" height="1746" alt="about us" src="https://github.com/user-attachments/assets/f70e5032-cb50-4ff5-b617-641275bce4c8" />
+
+##
+
+
+*  CONTACT PAGE
+   <img width="1920" height="1640" alt="contact page" src="https://github.com/user-attachments/assets/c1729c17-bbfd-4a86-9f78-fb51f79c73af" />
+
+##
+
+*  ACCOUNT PAGE
+   <img width="1920" height="1281" alt="account page" src="https://github.com/user-attachments/assets/818b332c-ad8e-45e3-96d3-31f1679261d5" />
+
+##
+
+*  CART PAGE
+   <img width="1920" height="1536" alt="cart or basket page" src="https://github.com/user-attachments/assets/9396911c-c220-4e91-ad10-89145c1aee29" />
